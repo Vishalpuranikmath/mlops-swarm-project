@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  iris-api:
+    image: ghcr.io/YOUR_GITHUB_USERNAME/iris-ml:latest
+    ports:
+      - "5000:5000"
+    deploy:
+      replicas: 3
+      restart_policy:
+        condition: on-failure
